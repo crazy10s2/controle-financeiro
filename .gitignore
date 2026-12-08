@@ -1,0 +1,5 @@
+main_backup.py
+movimentacoes_backup.json
+movimentacoes.tmp
+__pycache__/
+*.pyc
